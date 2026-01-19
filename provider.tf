@@ -7,7 +7,7 @@ terraform {
   }
   backend "s3" {
     bucket       = "terraform-remote-state-file.tf"
-    key          = "remote-state-demo"
+    key          = "remote-state-route"
     region       = "us-east-1"
     encrypt      = true
     use_lockfile = true
